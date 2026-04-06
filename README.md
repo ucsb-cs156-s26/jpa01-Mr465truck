@@ -1,7 +1,7 @@
 # jpa01-Mr465truck
 
 
-Deployed at: http://jpa01-mr465truck.dokku-06.cs.ucsb.edu
+Deployed at: https://jpa01-mr465truck.dokku-06.cs.ucsb.edu
 
 
 # About this repo
